@@ -7,16 +7,16 @@
   - Cuda
   - C#
   - Dart
- - Interpreted (scripting) languages
+- Interpreted (scripting) languages
   - Lua
   - Python
   - Julia
   - Bash
   - Zsh
   -R
- - Database languages
+- Database languages
   - SQL
- - Web design languages
+- Web design languages
   - Markdown
   - HTML
   - CSS
