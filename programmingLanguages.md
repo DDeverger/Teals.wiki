@@ -13,7 +13,7 @@
   - Julia
   - Bash
   - Zsh
-  -R
+  - R
 - Database languages
   - SQL
 - Web design languages
